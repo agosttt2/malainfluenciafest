@@ -110,14 +110,14 @@ textarea{min-height:84px;resize:vertical}
 
       <section class="buy" aria-labelledby="buy-h">
         <h2 id="buy-h" class="h2">Pagá por transferencia</h2>
-        <div class="price"><strong>$6.000</strong><span>por entrada</span></div>
+        <div class="price"><strong>$7.000</strong><span>por entrada</span></div>
         <div class="row">
           <div class="qty" role="group" aria-label="Cantidad de entradas">
             <button type="button" id="minus" aria-label="Quitar una entrada">−</button>
             <output id="qty" aria-live="polite">1</output>
             <button type="button" id="plus" aria-label="Sumar una entrada">+</button>
           </div>
-          <div class="total"><span id="total">$6.000</span><small id="qtyLabel">1 entrada</small></div>
+          <div class="total"><span id="total">$7.000</span><small id="qtyLabel">1 entrada</small></div>
         </div>
         <div class="alias">
           <small>Alias</small>
@@ -125,7 +125,7 @@ textarea{min-height:84px;resize:vertical}
           <span>Titular: Agostina Torti</span>
         </div>
         <button class="cta" type="button" id="copy">Copiar alias</button>
-        <p class="note">Transferí <b id="amount">$6.000</b> desde tu app. Después completá el paso de abajo.</p>
+        <p class="note">Transferí <b id="amount">$7.000</b> desde tu app. Después completá el paso de abajo.</p>
       </section>
 
       <section class="buy" id="card" style="margin-top:16px" aria-labelledby="card-h" hidden>
@@ -156,7 +156,7 @@ var WA_NUMBER = "5491135165493";
 var MP_LINK = "";   // sin opción de tarjeta
 var MP_PRICE = 6000;                          // monto de ese link
 /* ----------------------- */
-var PRICE = 6000, MAX = 4, qty = 1;
+var PRICE = 7000, MAX = 4, qty = 1;
 var $ = function (id) { return document.getElementById(id); };
 function money(n) { return "$" + n.toLocaleString("es-AR"); }
 function toast(msg) {
