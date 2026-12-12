@@ -69,6 +69,9 @@ textarea{min-height:84px;resize:vertical}
 .alias small{color:var(--muted);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
 .alias strong{font-family:var(--display);font-weight:400;font-size:clamp(24px,6vw,32px);letter-spacing:.02em;word-break:break-all;user-select:all}
 .alias span{color:var(--muted);font-size:14px}
+.maps{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.maps a{display:inline-flex;align-items:center;min-height:36px;padding:6px 12px;border:1px solid var(--violet);border-radius:999px;color:var(--fg);text-decoration:none;font-size:13px;font-weight:500}
+.maps a:hover{background:var(--surface-2)}
 @media (max-width:820px){.grid{grid-template-columns:minmax(0,1fr);gap:24px}.flyer{max-width:480px;margin-inline:auto}}
 @media (prefers-reduced-motion:no-preference){.cta{transition:filter .15s}}
 </style>
@@ -92,7 +95,12 @@ textarea{min-height:84px;resize:vertical}
       <dl class="facts">
         <dt>Fecha</dt><dd>Sábado 19 de diciembre</dd>
         <dt>Horario</dt><dd>21:00 a 02:00 hs</dd>
-        <dt>Lugar</dt><dd>El Loro Club Cultural<br>Av. Maipú 1952, Vicente López</dd>
+        <dt>Lugar</dt><dd>El Loro Club Cultural<br>Av. Maipú 1952, Vicente López
+          <span class="maps">
+            <a href="https://www.google.com/maps/search/?api=1&query=El%20Loro%20Club%20Cultural%2C%20Av.%20Maip%C3%BA%201952%2C%20Vicente%20L%C3%B3pez%2C%20Buenos%20Aires" target="_blank" rel="noopener">Google Maps</a>
+            <a href="https://waze.com/ul?q=El%20Loro%20Club%20Cultural%2C%20Av.%20Maip%C3%BA%201952%2C%20Vicente%20L%C3%B3pez%2C%20Buenos%20Aires&navigate=yes" target="_blank" rel="noopener">Waze</a>
+            <a href="https://maps.apple.com/?q=El%20Loro%20Club%20Cultural%2C%20Av.%20Maip%C3%BA%201952%2C%20Vicente%20L%C3%B3pez%2C%20Buenos%20Aires" target="_blank" rel="noopener">Apple Maps</a>
+          </span></dd>
       </dl>
 
       <div class="lineup">
